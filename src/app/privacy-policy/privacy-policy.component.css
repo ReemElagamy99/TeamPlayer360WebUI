@@ -1,0 +1,6 @@
+.cslist {
+	margin-left: 15px;
+}
+ul.cslist li{
+	list-style-type: disc;
+}

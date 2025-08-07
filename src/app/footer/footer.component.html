@@ -1,0 +1,172 @@
+<!--
+<footer id="footer" class="pb-0">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-4 col-md-5 col-sm-12 mb-5 mb-lg-0">
+                <h4 class="mb-4">Useful Links</h4>
+                <ul class="mnus">
+                    <li><a [routerLink]="['/how-it-works']" routerLinkActive="router-link-active">How it works</a></li>
+                    <li><a [routerLink]="['/whats-your-im']" routerLinkActive="router-link-active">What's your IM</a></li>
+                    <li><a [routerLink]="['/news']" routerLinkActive="router-link-active">News</a></li> -->
+               <!--       <li><a [routerLink]="['/partners']" routerLinkActive="router-link-active">Partners</a></li> 
+                    <li><a [routerLink]="['/contact']" routerLinkActive="router-link-active">Contact us</a></li>
+                </ul> 
+            </div>
+            <div class="col-lg-8 text-center col-md-7 col-sm-12">
+                <div class="foter_map">
+                    <a class="map_location uk" href="#"><i class="flaticon-location"></i></a>
+                    <div class="map_dtl uk">
+                        <h4>UK Address</h4>
+                        <ul>
+                            <li>Unit 29, Enterprise Industrial Estate, Bolina Road London SE16 3LF United Kingdom</li>
+                            <li>+44 (0)203 239 2186</li>
+                            <li>info@TeamPlayerHR.com</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        Social Icons 
+       Social Icons 
+ Social Icons 
+<div class="row">
+    <div class="col-12 text-center">
+        <a href="https://www.facebook.com/yourPage" class="fa fa-facebook" style="margin: 0 10px; color: turquoise;"></a>
+        <a href="https://www.twitter.com/yourUsername" class="fa fa-twitter" style="margin: 0 10px; color: turquoise;"></a>
+        <a href="https://www.instagram.com/yourUsername" class="fa fa-instagram" style="margin: 0 10px; color: turquoise;"></a>
+        <a href="https://www.linkedin.com/in/yourUsername" class="fa fa-linkedin" style="margin: 0 10px; color: turquoise;"></a>
+    </div>
+</div>
+
+        <div class="copyright">
+            <p>Copyright © {{currentYear}}. All rights reserved</p>
+        </div>
+    </div>
+</footer>
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Footer Design</title>
+<style>
+    :root {
+        --footer-background-color: #313949;
+        --footer-text-color: #ffffff;
+        --footer-heading-color: #ffd700;
+        --footer-link-color: #9cf;
+        --footer-icon-color: turquoise;
+        --footer-font-family: 'Arial', sans-serif;
+    }
+
+    .footer {
+        font-family: var(--footer-font-family);
+        background-color: var(--footer-background-color);
+        padding: 40px 0;
+        color: var(--footer-text-color);
+        line-height: 1.6;
+    }
+
+    .footer h4 {
+        color: var(--footer-heading-color);
+        margin-bottom: 20px;
+    }
+
+    .footer ul {
+        list-style: none;
+        padding: 0;
+    }
+
+    .footer a {
+        color: var(--footer-link-color);
+        text-decoration: none;
+        transition: color 0.3s;
+    }
+
+    .footer a:hover {
+        color: var(--footer-heading-color);
+    }
+
+    .footer .social-icons a {
+        font-size: 1.5em;
+        color: var(--footer-icon-color);
+    }
+
+    .footer .social-icons a:not(:last-child) {
+        margin-right: 15px;
+    }
+
+    .footer .container {
+        max-width: 1140px;
+        margin: 0 auto;
+        padding: 0 15px;
+    }
+
+    .footer .row {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .footer .col {
+        flex: 1;
+        min-width: 240px;
+        padding: 10px;
+    }
+
+    .footer .col-12 {
+        flex-basis: 100%;
+        text-align: center;
+    }
+</style>
+</head>
+<body>
+
+<footer class="footer">
+    <div class="container">
+        <div class="row">
+            <div class="col">
+                <h4>Explore More</h4>
+                <ul>
+                    <li><a href="/how-it-works">How it works</a></li>
+              <!--  <li><a href="/whats-your-im">What's your IM</a></li> -->
+                    <li><a href="/testimonials">Testimonials</a></li>
+                    <li><a href="/purchase"> Pricing </a></li>
+                    <li><a href="/contact">Contact us</a></li>
+
+
+                </ul>
+            </div>
+            <div class="col">
+                <div class="footer-address">
+                    <a href="#" class="map-location">
+                        <i class="flaticon-location"></i>
+                    </a>
+                    <h4>UK Address</h4>
+                    <ul>
+                        <li>29, Enterprise Industrial Estate, Bolina Road, London SE16 3LF, United Kingdom</li>
+                        <li>+44 (0)203 239 2186</li>
+                        <li>info@TeamPlayer360.com</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-12 social-icons">
+                <a href="https://www.facebook.com/yourPage"><i class="fa fa-facebook"></i></a>
+                <a href="https://www.twitter.com/yourUsername"><i class="fa fa-twitter"></i></a>
+                <a href="https://www.instagram.com/yourUsername"><i class="fa fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/company/teamplayer360us/posts/?feedView=all"><i class="fa fa-linkedin"></i></a>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-12">
+                <p>Copyright © {{currentYear}}. All rights reserved</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

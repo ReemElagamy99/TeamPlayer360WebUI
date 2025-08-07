@@ -1,0 +1,8 @@
+div.news_bx {
+    pointer-events: none;
+}
+
+a.readmore {
+    pointer-events: auto;
+    cursor: pointer;
+}

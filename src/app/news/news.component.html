@@ -1,0 +1,127 @@
+<!--
+
+<section id="slider" class="inner_bnr" style="background:url(assets/images/contact_bnr.jpg) no-repeat center center / cover;">
+	<h2 class="upr">News & Awards</h2>
+</section>
+
+<section id="news_cont">
+	<div class="container">
+		<div class="row">
+		   <div class="col-lg-4 col-md-6" *ngFor="let item of news">
+				<div class="news_bx">
+					<figure>
+						<img src="{{baseUrl+'storage/app/public/'+item.feature_image}}" />
+					</figure>
+					<div class="news_cont">
+						<h4>{{item.title}}</h4>
+						 <p>{{item.description}}...</p> 
+						<a class="readmore mt-3" [routerLink]="['/news',item.slug]" routerLinkActive="router-link-active" >know more <i class="flaticon-right-arrow"></i><span></span></a>
+					</div>
+				</div>
+		   </div>
+
+		</div>
+	</div>
+</section>
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us - TeamPlayer360</title>
+<style>
+    :root {
+        --background-color: #ffffff;
+        --text-color: #333;
+        --heading-color: #007BFF;
+        --link-color: #9cf;
+        --icon-color: turquoise;
+        --font-family: 'Arial', sans-serif;
+    }
+
+    body {
+        margin: 0;
+        font-family: var(--font-family);
+        color: var(--text-color);
+        background-color: #f4f4f4;
+    }
+
+    .container {
+        max-width: 1200px;
+        margin: auto;
+        padding: 20px;
+        text-align: center;
+    }
+
+    h1, h2, p {
+        margin: 0 0 20px;
+        color: var(--text-color);
+    }
+
+    .section {
+        background: var(--background-color);
+        padding: 30px 20px; /* Reduced padding for less space between sections */
+        text-align: center;
+    }
+
+    .section.left-align {
+        text-align: left;
+    }
+
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    #intro h1, #intro p, #aboutUs p, #founderSection h2, #founderSection p {
+        opacity: 0;
+        animation: fadeIn 1.5s ease-in-out forwards;
+    }
+
+    #intro p {
+        animation-delay: 0.5s;
+    }
+
+    #aboutUs p { animation-delay: 1s; }
+    #founderSection h2 { animation-delay: 1.5s; }
+    #founderSection p { animation-delay: 2s; }
+</style>
+</head>
+<body>
+
+<section id="intro" class="section">
+    <div class="container">
+        <h1 style="animation-delay: 0s;">About Us</h1>
+        <p style="animation-delay: 0.5s;">Discover more about <span class="logoText"><b>Team</b>Player360</span> and how we're revolutionising HR technology.</p>
+    </div>
+</section>
+
+
+<section id="aboutUs" style="background: var(--background-color); padding-bottom: 50px; text-align: left;">
+    <div class="container" style="text-align: left;">
+        <p><span class="logoText"><b>Team</b>Player360</span> is at the forefront of HR technology. It’s AI/SaaS technology revolutionizing the way organizations make hiring decisions and selecting the best participants for teams. We have developed an innovative tool that identifies candidates' compatibility with their potential line manager and team.</p>
+        <p>Unlike traditional personality tests and surveys, our 15-minute online questionnaire (not a psychometric test), developed by a UK Cambridge Human Behavioural Psychologist provides instant ratings and multiple matched profiles based on exclusive company profiles crafted through our proprietary technology.</p>
+        <p><b>Our Mission:</b> At <span class="logoText"><b>Team</b>Player360</span>, our mission is to empower employers, HR, and recruitment professionals to make informed hiring decisions. We believe that compatibility in the workplace is the key to success, leading to enhanced performance, longer retention, and cost savings. We are committed to positively impacting recruitment/hiring and sourcing practices by helping organizations find the best fit for their teams.</p>
+        <p>A real unique function of <span class="logoText"><b>Team</b>Player360</span> is that a job seeker can use <span class="logoText"><b>Team</b>Player360</span> technology and ask their future employer and colleagues to take the questionnaire to determine compatibility for cultural best fit.</p>
+    </div>
+</section>
+
+<section id="founderSection" class="section">
+    <div class="container">
+        <h2 style="animation-delay: 1.5s;">Meet Our Founder</h2>
+        <p style="animation-delay: 2s;">James Lanas is the visionary founder and CEO of <span class="logoText"><b>Team</b>Player360</span>. With a background in HR technology, He launched <span class="logoText"><b>Team</b>Player360</span> to transform how companies approach hiring by focusing on compatibility and cultural fit. His leadership and innovative insights have propelled <span class="logoText"><b>Team</b>Player360</span> to become a leader in HR solutions.</p>
+        <img src="/assets/images/James.png" style="animation: fadeIn 1.5s ease-in-out 2.5s forwards;" class="img-fluid" />
+    </div>
+</section>
+
+</body>
+</html>
+

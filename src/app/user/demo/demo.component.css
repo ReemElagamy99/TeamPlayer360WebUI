@@ -1,0 +1,139 @@
+.payment
+	{
+		border:1px solid #f2f2f2;
+		height:280px;
+        border-radius:20px;
+        background:#fff;
+	}
+  #paymentSuccess .payment_header
+   {
+	   background:#00ff87;
+	   padding:20px;
+       border-radius:20px 20px 0px 0px;
+
+   }
+   #paymentError .payment_header
+   {
+	   background:#ff2600;
+	   padding:20px;
+       border-radius:20px 20px 0px 0px;
+
+   }
+
+   .check
+   {
+	   margin:0px auto;
+	   width:50px;
+	   height:50px;
+	   border-radius:100%;
+	   background:#fff;
+	   text-align:center;
+   }
+
+   .check i
+   {
+	   vertical-align:middle;
+	   line-height:50px;
+	   font-size:30px;
+   }
+
+    .content
+    {
+        text-align:center;
+    }
+
+    .content  h1
+    {
+        font-size:25px;
+        padding-top:25px;
+    }
+
+    .content a
+    {
+        width:200px;
+        height:35px;
+        color:#fff;
+        border-radius:30px;
+        padding:5px 10px;
+        background:#00ff87;
+        transition:all ease-in-out 0.3s;
+    }
+
+    .content a:hover
+    {
+        text-decoration:none;
+        background:#000;
+    }
+    article{
+      width: 100%;
+      max-width: 700px;
+    }
+
+    .customLook{
+      --tag-bg                  : #0052BF;
+      --tag-hover               : #CE0078;
+      --tag-text-color          : #FFF;
+      --tags-border-color       : silver;
+      --tag-text-color--edit    : #111;
+      --tag-remove-bg           : var(--tag-hover);
+      --tag-pad                 : .6em 1em;
+      --tag-inset-shadow-size   : 1.3em;
+      --tag-remove-btn-bg--hover: black;
+
+      display: inline-block;
+      min-width: 0;
+      border: none;
+    }
+
+    .customLook .tagify__tag{
+      margin-top: 0;
+    }
+
+    .customLook .tagify__tag > div{
+      border-radius: 25px;
+    }
+
+    /* Do not show the "remove tag" (x) button when only a single tag remains */
+    .customLook .tagify__tag:only-of-type .tagify__tag__removeBtn{
+      display: none;
+    }
+
+    .customLook .tagify__tag__removeBtn{
+      opacity: 0;
+      transform: translateX(-6px) scale(.5);
+      margin-left: -3ch;
+      transition: .12s;
+    }
+
+    .customLook .tagify__tag:hover .tagify__tag__removeBtn{
+      transform: none;
+      opacity: 1;
+      margin-left: -1ch;
+    }
+
+    .customLook + button{
+      color: #0052BF;
+      font: bold 1.4em/1.65 Arial;
+      border: 0;
+      background: none;
+      box-shadow: 0 0 0 2px inset currentColor;
+      border-radius: 50%;
+      width: 1.65em;
+      height: 1.65em;
+      cursor: pointer;
+      outline: none;
+      transition: .1s ease-out;
+      margin: 0 0 0 5px;
+      vertical-align: top;
+    }
+
+    .customLook + button:hover{
+      box-shadow: 0 0 0 5px inset currentColor;
+    }
+
+    .customLook .tagify__input{
+      display: none;
+    }
+    .btn.btn-info.btn-sm {
+      margin-bottom: 2px;
+    }

@@ -1,0 +1,11 @@
+.error{
+  color: red;
+}
+.cdk-overlay-container {
+	z-index: 20000 !important;
+}
+
+.submitMessageBtnColor {
+  background-color: var(--theme-background-color);
+  color: white;
+}
